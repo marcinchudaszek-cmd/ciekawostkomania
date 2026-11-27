@@ -13,6 +13,7 @@ import CategoryFilter from "./components/CategoryFilter";
 import SearchBar from "./components/SearchBar";
 import QuizMode from "./components/QuizMode";
 import FactEditor from "./components/FactEditor";
+import UpdatePrompt from "./components/UpdatePrompt";
 
 type ViewMode = "random" | "search" | "browse" | "quiz" | "favorites";
 
@@ -470,6 +471,9 @@ export default function App() {
       {showEditor && (
         <FactEditor onSave={handleAddFact} onClose={() => setShowEditor(false)} />
       )}
+
+      {/* Aktualizacja z Google Play + „Co nowego” */}
+      <UpdatePrompt />
     </div>
   );
 }
